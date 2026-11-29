@@ -14,7 +14,7 @@ I'm a Computer Science graduate pursuing my **M.S. in Computer Science at the Un
 
 ### 🚀 Featured Projects
 
-* **[simPL Interpreter & Static Type Checker](https://github.com/AidenSnelson)** — A statically-typed language interpreter built from scratch in Java featuring a recursive-descent parser, AST Visitor architecture, compile-time type checker, and lexical closures.
+* **[simPL Interpreter & Static Type Checker](https://github.com/AidenSnelson/simPL-FinalProject.git)** — A statically-typed language interpreter built from scratch in Java featuring a recursive-descent parser, AST Visitor architecture, compile-time type checker, and lexical closures.
 * **[Pipelined Processor & Cache Simulator (CAT2 VM)](https://github.com/AidenSnelson/Computer-Arch-II-FinalProject.git)** — A 5-stage pipelined CPU simulator (`IF`, `ID`, `EX`, `MEM`, `WB`), two-pass assembler, and L1/L2 cache hierarchy model implemented in Python and Assembly.
 * **Enterprise Security Operations Lab** — Multi-OS Splunk and Wazuh SIEM environment for centralized log ingestion, brute-force detection rule tuning, and incident response reporting.
 * **Log Anomaly & MITRE ATT&CK Detector *(In Progress)*** — Modular Python CLI engine for parsing authentication/web logs, detecting brute-force and anomalous access patterns, and generating structured JSON alerts.
