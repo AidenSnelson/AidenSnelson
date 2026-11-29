@@ -24,4 +24,4 @@ I'm a Computer Science graduate pursuing my **M.S. in Computer Science at the Un
 ### 📫 Connect With Me
 
 * **Email:** snelson.aiden13@gmail.com
-* **LinkedIn:** [Add your LinkedIn URL here]
+* **LinkedIn:** [www.linkedin.com/in/aiden-snelson-274943338]
