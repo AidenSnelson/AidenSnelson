@@ -1,27 +1,29 @@
 ### Hi, I'm Aiden Snelson 👋
 
-I'm a Computer Science graduate pursuing my **M.S. in Computer Science at the University of Texas at Arlington**, focused on **Software Engineering** and **Cybersecurity / Detection Engineering**. I enjoy building systems from the ground up—from statically-typed language interpreters and cycle-accurate CPU simulators to automated log analysis and threat-detection tooling.
+I'm a Computer Science graduate pursuing my **M.S. in Computer Science at the University of Texas at Arlington**, focused on **Software Engineering** and **Cybersecurity / Detection Engineering**. I build security tooling, static analyzers, language/architecture projects, and low-level systems in Python, Java, and C.
 
 ---
 
 ### 🔧 Technical Stack
 
-* **Languages:** Python, Java, C, SQL, Assembly
-* **Security & Networking:** Splunk, Wazuh, Wireshark, Nmap, Log Analysis, Threat Detection, MITRE ATT&CK, TCP/IP, DNS
-* **Systems & Cloud:** Linux, macOS, Windows, Virtualization, Microsoft Azure, Git / GitHub
+* **Languages:** Python, Java, C, SQL, Assembly, HTML
+* **Security & Networking:** MITRE ATT&CK, CWE Analysis, AST Static Analysis, Log Anomaly Detection, Embedded Security, Splunk, Wazuh, Wireshark, Nmap, TCP/IP, DNS
+* **Systems & Cloud:** Linux, macOS, Windows, Virtualization, Microsoft Azure, Git / GitHub, PowerShell
 
 ---
 
-### 🚀 Featured Projects
+### 🚀 GitHub Repositories & Projects
 
-* **[simPL Interpreter & Static Type Checker](https://github.com/AidenSnelson/simPL-FinalProject.git)** — A statically-typed language interpreter built from scratch in Java featuring a recursive-descent parser, AST Visitor architecture, compile-time type checker, and lexical closures.
-* **[Pipelined Processor & Cache Simulator (CAT2 VM)](https://github.com/AidenSnelson/Computer-Arch-II-FinalProject.git)** — A 5-stage pipelined CPU simulator (`IF`, `ID`, `EX`, `MEM`, `WB`), two-pass assembler, and L1/L2 cache hierarchy model implemented in Python and Assembly.
-* **Enterprise Security Operations Lab** — Multi-OS Splunk and Wazuh SIEM environment for centralized log ingestion, brute-force detection rule tuning, and incident response reporting.
-* **[Log Anomaly & MITRE ATT&CK Detector](https://github.com/AidenSnelson/Log-Anomaly-Detector.git)** — Modular Python CLI engine for parsing authentication/web logs, detecting brute-force and anomalous access patterns, and generating structured JSON alerts.
+* **[ast-vuln-scanner](https://github.com/AidenSnelson/ast-vuln-scanner)** — Python AST static vulnerability scanner detecting insecure patterns mapped to CWEs (`CWE-78`, `CWE-95`, `CWE-328`, `CWE-502`, `CWE-798`) with JSON output, CI/CD `--fail-on` exit gating, and unit tests.
+* **[Log-Anomaly-Detector](https://github.com/AidenSnelson/Log-Anomaly-Detector)** — Python CLI tool for parsing SSH authentication logs, detecting brute-force bursts (`T1110.001`) and post-failure logins (`T1078`) across sliding time windows, and exporting JSON triage alerts.
+* **[EmbeddedSecurity](https://github.com/AidenSnelson/EmbeddedSecurity)** — Embedded security implementations and low-level systems experiments written in C.
+* **[Portfolio](https://github.com/AidenSnelson/Portfolio)** — Personal web portfolio showcasing software engineering and cybersecurity projects.
+* **[simPL-FinalProject](https://github.com/AidenSnelson/simPL-FinalProject)** — Programming language implementation and analysis project built in Java.
+* **[Computer-Arch-II-FinalProject](https://github.com/AidenSnelson/Computer-Arch-II-FinalProject)** — Computer architecture project implemented in Python.
 
 ---
 
 ### 📫 Connect With Me
 
 * **Email:** snelson.aiden13@gmail.com
-* **LinkedIn:** [www.linkedin.com/in/aiden-snelson-274943338]
+* **LinkedIn:** [www.linkedin.com/in/aiden-snelson-274943338](https://www.linkedin.com/in/aiden-snelson-274943338)
